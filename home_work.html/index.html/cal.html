@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body
+        {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: chocolate;
+            height: 250px; 
+            border: 3px solid;
+            border-radius: 10px;
+            width: 200px;
+            margin: 30px;
+        }
+        .display
+        {
+            background-color: #434242;
+            padding: 10px;
+            color: aliceblue;
+            border-radius: 5px;
+            text-align: right;
+            margin-bottom: 15px;
+            /* height: 50px; */
+            /* overflow-x: auto; */
+        }
+        .buttons
+        {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        
+           
+        }
+        button
+        {
+            background-color: #3b3a3a;
+            color: rgb(235, 226, 226);
+            border-radius:5px;
+            font-size: medium;
+            cursor: pointer;
+            transition: backgroung-color 0.3s;
+
+        
+        }
+       
+        
+    </style>
+</head>
+<body>
+    <div class="calculater">
+        <input type="text" class="display" placeholder="0" disabled>
+            <div class="buttons">
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button class="operator">/</button>
+
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button  class="operator">*</button>
+
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button class="operator">-</button>
+
+                <button>0</button>
+                <button>.</button>
+                <button>=</button>
+                <button class="operator">+</button>
+
+            </div>
+
+        </div>
+
+    </div>
+</body>
+</html>
